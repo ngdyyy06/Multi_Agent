@@ -1,0 +1,211 @@
+.agent-configuration {
+  padding: 20px 0;
+  border-top: 1px solid var(--ao-border);
+  margin-top: 20px;
+}
+.agent-configuration h3 {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+.agent-config-note {
+  color: var(--ao-text-secondary);
+  font-size: 12px;
+  line-height: 1.7;
+  margin: 8px 0 16px;
+}
+.agent-configuration fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+  display: grid;
+  gap: 16px;
+}
+.agent-configuration label {
+  display: grid;
+  gap: 8px;
+  font-size: 12px;
+  font-weight: 500;
+}
+.agent-configuration input:not([type="checkbox"]),
+.agent-configuration textarea {
+  width: 100%;
+  min-width: 0;
+  border: 1px solid var(--ao-border-strong);
+  border-radius: 8px;
+  padding: 10px 12px;
+  font: inherit;
+  font-size: 13px;
+  color: var(--ao-text);
+  background: white;
+  line-height: 1.7;
+}
+.agent-configuration textarea {
+  resize: vertical;
+}
+.agent-configuration .agent-toggle {
+  display: flex;
+  align-items: center;
+  min-height: 32px;
+}
+.agent-toggle input,
+.chat-team input {
+  accent-color: var(--ao-action);
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+}
+.agent-config-success {
+  color: #0f766e;
+  font-size: 12px;
+  margin-top: 12px;
+}
+.agent-configuration fieldset:disabled {
+  opacity: 0.6;
+}
+.ceo-connection {
+  cursor: pointer;
+  min-height: 36px;
+}
+.ceo-connection.is-connected {
+  color: #0f766e;
+  background: #f0fdfa;
+  border-color: #99f6e4;
+}
+.ceo-connection.is-connected > span {
+  background: #0f766e;
+}
+.chat-message.is-assistant {
+  align-items: flex-start;
+}
+.chat-message.is-assistant > p {
+  color: var(--ao-text);
+  background: #f1f5f9;
+  border-radius: 4px 16px 16px;
+}
+.chat-message-author .ceo-avatar {
+  width: 30px;
+  height: 30px;
+  font-size: 11px;
+  border-radius: 9px;
+}
+.chat-message > .chat-send-error {
+  background: #fff7ed;
+  color: #9a3412;
+  font-size: 12px;
+  margin-top: 8px;
+}
+.chat-retry {
+  margin-top: 8px;
+  font-size: 12px;
+}
+.chat-working {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--ao-text-secondary);
+  font-size: 13px;
+  padding: 8px 0;
+}
+.chat-team {
+  margin-bottom: 12px;
+  border: 1px solid var(--ao-border);
+  border-radius: 10px;
+  background: #f8fafc;
+  font-size: 12px;
+}
+.chat-team summary {
+  cursor: pointer;
+  padding: 12px;
+  font-weight: 600;
+}
+.chat-team summary span {
+  color: var(--ao-text-muted);
+  font-weight: 400;
+  margin-left: 8px;
+}
+.chat-team > p {
+  margin: 0 12px 12px;
+  line-height: 1.6;
+  color: var(--ao-text-secondary);
+}
+.chat-team-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  padding: 0 12px 12px;
+  max-height: 124px;
+  overflow-y: auto;
+}
+.chat-team-list > div {
+  min-width: 0;
+  border: 1px solid var(--ao-border);
+  border-radius: 8px;
+  padding: 8px;
+  background: white;
+}
+.chat-team-list label {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  min-height: 28px;
+}
+.chat-team-list button {
+  color: var(--ao-action);
+  background: none;
+  border: 0;
+  padding: 6px 0 0 24px;
+  min-height: 32px;
+  font-size: 11px;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.chat-consultations {
+  max-width: 100%;
+  width: 100%;
+  border: 1px solid var(--ao-border);
+  border-radius: 10px;
+  font-size: 12px;
+  margin-top: 12px;
+}
+.chat-consultations summary {
+  padding: 12px;
+  cursor: pointer;
+  color: var(--ao-action);
+}
+.chat-consultations > div {
+  padding: 16px;
+  border-top: 1px solid var(--ao-border);
+}
+.chat-consultations small {
+  display: block;
+  color: var(--ao-text-muted);
+  margin-top: 4px;
+}
+.chat-consultations p {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.8;
+  margin-top: 12px;
+}
+.chat-compose-wrap {
+  max-height: 75%;
+  overflow-y: auto;
+}
+@media (max-width: 639px) {
+  .chat-team-list {
+    grid-template-columns: minmax(0, 1fr);
+    max-height: 100px;
+  }
+  .agent-configuration input:not([type="checkbox"]),
+  .agent-configuration textarea {
+    font-size: 16px;
+  }
+  .chat-team summary span {
+    display: block;
+    margin: 4px 0 0 14px;
+  }
+  .chat-compose-note {
+    font-size: 10px;
+  }
+}

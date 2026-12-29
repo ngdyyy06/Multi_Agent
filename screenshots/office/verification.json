@@ -1,0 +1,167 @@
+{
+  "independentHumanModels": [
+    {
+      "id": "ceo",
+      "exists": true,
+      "meshes": 39,
+      "position": [
+        4.9,
+        0,
+        -4.82
+      ],
+      "head": [
+        0.039999999999999994,
+        0.03497412605976622,
+        0
+      ],
+      "elbow": 0.15999999999999998
+    },
+    {
+      "id": "tech-lead",
+      "exists": true,
+      "meshes": 39,
+      "position": [
+        -4.8,
+        0,
+        -5.02
+      ],
+      "head": [
+        0.18999999999999997,
+        0.04364790169277486,
+        0
+      ],
+      "elbow": 1.2499999999999998
+    },
+    {
+      "id": "frontend",
+      "exists": true,
+      "meshes": 38,
+      "position": [
+        -5.2,
+        0,
+        -0.1299999999999999
+      ],
+      "head": [
+        0.11999999999999998,
+        0.03278386605383712,
+        0
+      ],
+      "elbow": 0.8522175566189161
+    },
+    {
+      "id": "backend",
+      "exists": true,
+      "meshes": 36,
+      "position": [
+        -2.1,
+        0,
+        -0.1299999999999999
+      ],
+      "head": [
+        0.11999999999999998,
+        -0.008221504844454013,
+        0
+      ],
+      "elbow": 0.8522175566189161
+    },
+    {
+      "id": "database",
+      "exists": true,
+      "meshes": 39,
+      "position": [
+        1,
+        0,
+        -0.1299999999999999
+      ],
+      "head": [
+        0.11999999999999998,
+        -0.041668062104166285,
+        0
+      ],
+      "elbow": 0.8522175566189161
+    },
+    {
+      "id": "qa",
+      "exists": true,
+      "meshes": 38,
+      "position": [
+        -5.2,
+        0,
+        3.27
+      ],
+      "head": [
+        0.11999999999999998,
+        -0.036805195227421775,
+        0
+      ],
+      "elbow": 0.8522175566189161
+    },
+    {
+      "id": "code-review",
+      "exists": true,
+      "meshes": 39,
+      "position": [
+        -2.1,
+        0,
+        3.27
+      ],
+      "head": [
+        0.18999999999999997,
+        0.0018961984055602156,
+        0
+      ],
+      "elbow": 1.2499999999999998
+    },
+    {
+      "id": "devops",
+      "exists": true,
+      "meshes": 36,
+      "position": [
+        1,
+        0,
+        3.27
+      ],
+      "head": [
+        0.11999999999999998,
+        0.03885423596923712,
+        0
+      ],
+      "elbow": 0.8522175566189161
+    }
+  ],
+  "observedSoftwareFps": 6,
+  "walking": {
+    "before": [
+      -5.2,
+      -0.1299999999999999
+    ],
+    "after": [
+      -5.095,
+      -0.2899999999999999
+    ]
+  },
+  "video": "actual-motion.webm",
+  "arrivedAtMeeting": {
+    "id": "frontend",
+    "name": "Frontend Agent",
+    "role": "Frontend Developer",
+    "initials": "FE",
+    "departmentId": "engineering",
+    "desk": "TECH-02",
+    "animation": "talking",
+    "label": "Trao đổi",
+    "paused": false,
+    "currentTask": "Trao đổi · Khu trao đổi",
+    "position": [
+      5.05,
+      1.65
+    ],
+    "rotation": -0.060532019782107455,
+    "stage": "visiting",
+    "seated": 0,
+    "distanceWalked": 10.890289066338996,
+    "destination": "Khu trao đổi"
+  },
+  "webglFallback": true,
+  "status": "PASS"
+}

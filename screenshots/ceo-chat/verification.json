@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "activeNavigation": true,
+  "backForward": true,
+  "persistence": true,
+  "separateDrafts": true,
+  "noDemoButtons": true,
+  "offlineErrorsAndRetry": true,
+  "providerReplies": "controlled browser fixtures; no live provider key",
+  "assistantPersistence": true,
+  "specialistSelection": true,
+  "realConfigSaveAndRestore": true,
+  "widths": [
+    1440,
+    1024,
+    768,
+    375,
+    320
+  ],
+  "errors": []
+}

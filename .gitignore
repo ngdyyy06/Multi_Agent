@@ -1,0 +1,11 @@
+node_modules/
+frontend/dist/
+.env
+.env.*
+!.env.example
+.taste-skill/chrome-*/
+.taste-skill/check-*/
+coverage/
+*.log
+backend/data/
+.taste-skill/

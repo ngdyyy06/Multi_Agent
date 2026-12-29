@@ -1,0 +1,72 @@
+{
+  "status": "PASS",
+  "models": [
+    {
+      "id": "ceo",
+      "version": 2,
+      "profile": "ceo",
+      "meshes": 54,
+      "vertices": 152972,
+      "invalid": 0
+    },
+    {
+      "id": "tech-lead",
+      "version": 2,
+      "profile": "tech-lead",
+      "meshes": 52,
+      "vertices": 157412,
+      "invalid": 0
+    },
+    {
+      "id": "frontend",
+      "version": 2,
+      "profile": "frontend",
+      "meshes": 50,
+      "vertices": 163508,
+      "invalid": 0
+    },
+    {
+      "id": "backend",
+      "version": 2,
+      "profile": "backend",
+      "meshes": 52,
+      "vertices": 168197,
+      "invalid": 0
+    },
+    {
+      "id": "database",
+      "version": 2,
+      "profile": "database",
+      "meshes": 44,
+      "vertices": 146012,
+      "invalid": 0
+    },
+    {
+      "id": "qa",
+      "version": 2,
+      "profile": "qa",
+      "meshes": 46,
+      "vertices": 142244,
+      "invalid": 0
+    },
+    {
+      "id": "code-review",
+      "version": 2,
+      "profile": "code-review",
+      "meshes": 50,
+      "vertices": 151580,
+      "invalid": 0
+    },
+    {
+      "id": "devops",
+      "version": 2,
+      "profile": "devops",
+      "meshes": 52,
+      "vertices": 168197,
+      "invalid": 0
+    }
+  ],
+  "renderCalls": 1151,
+  "triangles": 880958,
+  "errors": []
+}

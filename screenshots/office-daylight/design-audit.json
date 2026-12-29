@@ -1,0 +1,81 @@
+{
+  "status": "PASS",
+  "results": [
+    {
+      "width": 1280,
+      "overflow": false,
+      "brand": "Duy Nguyen",
+      "font": "\"Be Vietnam Pro\", sans-serif",
+      "sceneWidth": 771.890625,
+      "asideWidth": 364.09375,
+      "overlappingHud": false,
+      "qualityHeight": 42,
+      "workflowButtonHeight": 40,
+      "primaryFill": "rgb(37, 99, 235)",
+      "primaryGradient": "none",
+      "pillWrap": "nowrap",
+      "footerContrast": 6.990817067542654
+    },
+    {
+      "width": 1440,
+      "overflow": false,
+      "brand": "Duy Nguyen",
+      "font": "\"Be Vietnam Pro\", sans-serif",
+      "sceneWidth": 880.609375,
+      "asideWidth": 415.390625,
+      "overlappingHud": false,
+      "qualityHeight": 42,
+      "workflowButtonHeight": 40,
+      "primaryFill": "rgb(37, 99, 235)",
+      "primaryGradient": "none",
+      "pillWrap": "nowrap",
+      "footerContrast": 6.990817067542654
+    },
+    {
+      "width": 1920,
+      "overflow": false,
+      "brand": "Duy Nguyen",
+      "font": "\"Be Vietnam Pro\", sans-serif",
+      "sceneWidth": 1356,
+      "asideWidth": 420,
+      "overlappingHud": false,
+      "qualityHeight": 42,
+      "workflowButtonHeight": 40,
+      "primaryFill": "rgb(37, 99, 235)",
+      "primaryGradient": "none",
+      "pillWrap": "nowrap",
+      "footerContrast": 6.990817067542654
+    },
+    {
+      "width": 375,
+      "overflow": false,
+      "brand": "Duy Nguyen",
+      "font": "\"Be Vietnam Pro\", sans-serif",
+      "sceneWidth": 351,
+      "asideWidth": 351,
+      "overlappingHud": false,
+      "qualityHeight": 44,
+      "workflowButtonHeight": 44,
+      "primaryFill": "rgb(37, 99, 235)",
+      "primaryGradient": "none",
+      "pillWrap": "nowrap",
+      "footerContrast": 6.990817067542654
+    },
+    {
+      "width": 320,
+      "overflow": false,
+      "brand": "Duy Nguyen",
+      "font": "\"Be Vietnam Pro\", sans-serif",
+      "sceneWidth": 296,
+      "asideWidth": 296,
+      "overlappingHud": false,
+      "qualityHeight": 44,
+      "workflowButtonHeight": 44,
+      "primaryFill": "rgb(37, 99, 235)",
+      "primaryGradient": "none",
+      "pillWrap": "nowrap",
+      "footerContrast": 6.990817067542654
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,22 @@
+{
+  "ceoFacesIntoRoom": true,
+  "noPersistentNameplates": true,
+  "wheelDragRightDragAndPinchDoNotMoveCamera": true,
+  "buttonZoom": true,
+  "hoverPickingAndNoAutoFocus": true,
+  "walking": {
+    "before": [
+      -5.524050000000001,
+      1.25
+    ],
+    "after": [
+      -5.510000000000001,
+      0.20671999997496743
+    ]
+  },
+  "businessTripAndReturn": true,
+  "managementOnly": true,
+  "reducedMotion": true,
+  "webglFallback": true,
+  "status": "PASS"
+}

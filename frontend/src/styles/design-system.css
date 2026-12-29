@@ -1,0 +1,112 @@
+body {
+  font-size: var(--ao-font-body);
+  color: var(--ao-text);
+  background: var(--ao-bg);
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: default;
+  transform: none;
+}
+.office-fallback {
+  overflow: auto;
+}
+.office-retry {
+  margin: 4px 20px 16px;
+}
+select:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+h1 {
+  font-size: var(--ao-font-page);
+}
+.button {
+  min-height: 40px;
+  border-radius: var(--ao-radius-control);
+  font-size: var(--ao-font-data);
+  transition:
+    background var(--ao-motion-hover),
+    border-color var(--ao-motion-hover),
+    transform var(--ao-motion-press);
+}
+.button.primary {
+  color: var(--ao-on-action);
+  background: var(--ao-action);
+  border-color: var(--ao-action);
+}
+.button.primary:hover {
+  background: var(--ao-action-hover);
+  border-color: var(--ao-action-hover);
+}
+.button.secondary {
+  color: var(--ao-text-secondary);
+  background: var(--ao-surface);
+  border-color: var(--ao-border-strong);
+}
+.button.secondary:hover {
+  background: var(--ao-surface-hover);
+  border-color: var(--ao-accent);
+}
+.icon-button {
+  min-width: 36px;
+  min-height: 36px;
+  border-radius: var(--ao-radius-control);
+}
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--ao-focus);
+  outline-offset: 3px;
+}
+.app-header {
+  background: var(--ao-surface);
+}
+.menu-reserve {
+  background: var(--ao-surface-soft);
+}
+.page-content {
+  padding-inline: var(--ao-space-5);
+}
+.page-heading p,
+.dialog-intro {
+  font-size: var(--ao-font-body);
+  color: var(--ao-text-secondary);
+}
+.dialog {
+  border-radius: var(--ao-radius-dialog);
+  background: var(--ao-surface);
+  box-shadow: var(--ao-shadow-dialog);
+}
+.dialog::backdrop {
+  background: var(--ao-scrim);
+}
+.toast {
+  box-shadow: var(--ao-shadow-soft);
+}
+@media (max-width: 639px) {
+  .dialog button,
+  .page-heading .button {
+    min-height: 44px;
+  }
+  .field input,
+  .field textarea,
+  .field select {
+    font-size: 16px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    transition: none !important;
+  }
+  button:hover,
+  button:active {
+    transform: none !important;
+  }
+}

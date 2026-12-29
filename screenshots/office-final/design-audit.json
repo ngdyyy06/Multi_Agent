@@ -1,0 +1,24 @@
+{
+  "desktop": {
+    "foreground": "rgb(80, 86, 74)",
+    "background": "rgb(255, 254, 251)",
+    "font": "12px"
+  },
+  "mobile375": {
+    "quality": {
+      "x": 242,
+      "y": 310.171875,
+      "width": 102,
+      "height": 44
+    },
+    "workflow": {
+      "x": 50,
+      "y": 1428.25,
+      "width": 295,
+      "height": 44
+    },
+    "overflow": false
+  },
+  "overflow320": false,
+  "status": "PASS"
+}

@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "provider": "controlled tool-calling fixture; no live provider",
+  "realFilesystemEdits": true,
+  "realTestFailureRepairPass": true,
+  "automaticCEOPlan": true,
+  "agentConversation": true,
+  "durableSeparateMemory": true,
+  "reloadRestoresJob": true,
+  "duplicateExecutionPrevented": true,
+  "cancellation": true,
+  "checks": [
+    {
+      "command": "npm run test",
+      "passed": false,
+      "exitCode": 1
+    },
+    {
+      "command": "npm run test",
+      "passed": true,
+      "exitCode": 0
+    },
+    {
+      "command": "npm run build",
+      "passed": true,
+      "exitCode": 0
+    }
+  ],
+  "widths": [
+    1440,
+    1024,
+    768,
+    375,
+    320
+  ],
+  "errors": []
+}

@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "activeNavigation": true,
+  "backForward": true,
+  "persistence": true,
+  "separateDrafts": true,
+  "noDemoButtons": true,
+  "offlineHonesty": true,
+  "widths": [
+    1440,
+    1024,
+    768,
+    375,
+    320
+  ],
+  "errors": []
+}

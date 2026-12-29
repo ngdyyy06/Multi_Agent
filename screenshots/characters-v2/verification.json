@@ -1,0 +1,211 @@
+{
+  "independentHumanModels": [
+    {
+      "id": "ceo",
+      "exists": true,
+      "meshes": 56,
+      "position": [
+        4.9,
+        0,
+        -4.82
+      ],
+      "head": [
+        0.04,
+        0.08281082406220162,
+        0
+      ],
+      "elbow": 0.16,
+      "thigh": 1.45,
+      "screen": {
+        "x": 885.7897775583305,
+        "y": 504.65350499915434
+      }
+    },
+    {
+      "id": "tech-lead",
+      "exists": true,
+      "meshes": 54,
+      "position": [
+        -4.8,
+        0,
+        -5.02
+      ],
+      "head": [
+        0.19,
+        0.04334946611022947,
+        0
+      ],
+      "elbow": 1.25,
+      "thigh": 1.45,
+      "screen": {
+        "x": 560.8278450498862,
+        "y": 360.61951684555504
+      }
+    },
+    {
+      "id": "frontend",
+      "exists": true,
+      "meshes": 52,
+      "position": [
+        -5.2,
+        0,
+        -0.1299999999999999
+      ],
+      "head": [
+        0.12,
+        0.01340912123124811,
+        0
+      ],
+      "elbow": 0.8016435452863553,
+      "thigh": 1.45,
+      "screen": {
+        "x": 415.85860404840685,
+        "y": 448.45799780878315
+      }
+    },
+    {
+      "id": "backend",
+      "exists": true,
+      "meshes": 54,
+      "position": [
+        -2.1,
+        0,
+        -0.1299999999999999
+      ],
+      "head": [
+        0.12,
+        -0.028859507868411894,
+        0
+      ],
+      "elbow": 0.8016435452863553,
+      "thigh": 1.45,
+      "screen": {
+        "x": 521.2118762462266,
+        "y": 493.420548125833
+      }
+    },
+    {
+      "id": "database",
+      "exists": true,
+      "meshes": 46,
+      "position": [
+        1,
+        0,
+        -0.1299999999999999
+      ],
+      "head": [
+        0.12,
+        -0.04459483852629345,
+        0
+      ],
+      "elbow": 0.8016435452863553,
+      "thigh": 1.45,
+      "screen": {
+        "x": 626.4056334279584,
+        "y": 538.5126725032977
+      }
+    },
+    {
+      "id": "qa",
+      "exists": true,
+      "meshes": 48,
+      "position": [
+        -5.2,
+        0,
+        3.27
+      ],
+      "head": [
+        0.12,
+        -0.019329880302735518,
+        0
+      ],
+      "elbow": 0.8016435452863553,
+      "thigh": 1.45,
+      "screen": {
+        "x": 325.9545127510267,
+        "y": 512.5977841721722
+      }
+    },
+    {
+      "id": "code-review",
+      "exists": true,
+      "meshes": 52,
+      "position": [
+        -2.1,
+        0,
+        3.27
+      ],
+      "head": [
+        0.19,
+        0.023706880726847183,
+        0
+      ],
+      "elbow": 1.25,
+      "thigh": 1.45,
+      "screen": {
+        "x": 431.46685698736684,
+        "y": 557.4321443362121
+      }
+    },
+    {
+      "id": "devops",
+      "exists": true,
+      "meshes": 54,
+      "position": [
+        1,
+        0,
+        3.27
+      ],
+      "head": [
+        0.12,
+        0.044947644946048505,
+        0
+      ],
+      "elbow": 0.8016435452863553,
+      "thigh": 1.45,
+      "screen": {
+        "x": 537.1644103429074,
+        "y": 602.1164610329577
+      }
+    }
+  ],
+  "observedRendererFps": 141.32649707929994,
+  "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 4050 Laptop GPU (0x000028E1) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "scenePicking": true,
+  "fullscreen": true,
+  "walking": {
+    "before": [
+      -5.2,
+      -0.1737850000500678
+    ],
+    "after": [
+      -3.7263250000000134,
+      -0.2899999999999999
+    ]
+  },
+  "video": "actual-motion.webm",
+  "arrivedAtMeeting": {
+    "id": "frontend",
+    "name": "Frontend Agent",
+    "role": "Frontend Developer",
+    "initials": "FE",
+    "departmentId": "engineering",
+    "desk": "TECH-02",
+    "animation": "talking",
+    "label": "Trao đổi",
+    "paused": false,
+    "currentTask": "Trao đổi · Khu trao đổi",
+    "position": [
+      5.05,
+      1.65
+    ],
+    "rotation": -0.060532019782107455,
+    "stage": "visiting",
+    "seated": 0,
+    "distanceWalked": 10.890289066339108,
+    "destination": "Khu trao đổi"
+  },
+  "reducedMotion": true,
+  "webglFallback": true,
+  "status": "PASS"
+}
